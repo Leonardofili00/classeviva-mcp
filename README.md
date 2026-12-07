@@ -83,3 +83,10 @@ Recupera le lezioni tra due date.
 - `to_date`: Data di fine (formato YYYY-MM-DD)
 
 **Ritorna:** Lista di lezioni con giorno della settimana, data, orario, tipo, note e autore.
+
+## ToDo list
+- [x] Agenda
+- [x] Lezioni
+- [ ] Materiali
+- [ ] Bacheca
+- [ ] Voti
